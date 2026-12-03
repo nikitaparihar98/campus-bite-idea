@@ -1,0 +1,10 @@
+{
+  "description": "An editable UX research case study for students and design teams, presenting CampusBite findings and a concept for faster, more predictable campus food ordering.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
